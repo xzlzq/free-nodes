@@ -1,87 +1,120 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇹🇼TW - udptoos.com
-  port: 47396
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  server: free.fugui.lol
-  servername: swdist.apple.com
-  skip-cert-verify: true
-  sni: swdist.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺RU - udptoos.com
-  network: grpc
+- name: 🇧🇪BE - udptoos.com
   port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
+  server: 146.70.123.98
   skip-cert-verify: true
-  sni: vps3.nemnogogo.com
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: '🇷🇺RU - udptoos.com #2'
-  network: grpc
+- name: 🇩🇪DE - udptoos.com
+  password: None
   port: 443
-  server: vps3.nemnogogo.com
-  servername: vps3.nemnogogo.com
+  server: 149.36.50.1
   skip-cert-verify: true
-  sni: vps3.nemnogogo.com
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- grpc-opts:
-    grpc-service-name: mobile.api.Event
-  name: '🇷🇺RU - udptoos.com #3'
-  network: grpc
+- name: '🇩🇪DE - udptoos.com #2'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇩🇪DE - udptoos.com #3'
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇫🇷FR - udptoos.com
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇬🇧GB - udptoos.com
   port: 443
-  server: vps3.nemnogogo.com
+  server: 212.102.63.31
   skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h2
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: '🇷🇺RU - udptoos.com #4'
-  network: grpc
+- name: 🇮🇪IE - udptoos.com
   port: 443
-  server: 85.208.86.68
-  servername: river-3-317.rtbcdn.ru
+  server: 34.249.214.108
   skip-cert-verify: true
-  sni: river-3-317.rtbcdn.ru
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-  name: 🇹🇷TR - udptoos.com
-  network: grpc
+- name: '🇮🇪IE - udptoos.com #2'
   port: 443
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  server: 153.56.231.73
-  servername: 717252g.nl8.h1clayd.click
+  server: 18.200.158.139
   skip-cert-verify: true
-  sni: 717252g.nl8.h1clayd.click
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 🇳🇱NL - udptoos.com
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #2'
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '🇳🇱NL - udptoos.com #3'
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #4'
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #5'
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '🇳🇱NL - udptoos.com #6'
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US - udptoos.com
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: usgp1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇨🇦CA - udptoos.com
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
